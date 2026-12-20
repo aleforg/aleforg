@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="670" viewBox="0 0 960 670" role="img" aria-labelledby="title description">
+<title id="title">Alessio Forgione — GitHub profile in ASCII art</title>
+<desc id="description">Colorful terminal profile of Alessio Forgione, a Computer Science student at the University of Salerno learning cybersecurity, passionate about software development since childhood. Technologies: Python, Rust, React, Next.js, Flutter, Node.js, Spring, Kotlin, Android and Jetpack Compose. Interests include martial arts and chess. Portfolio: alessioforgione.dev.</desc>
+<defs>
+  <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4EE4BC" stop-opacity=".85"/><stop offset=".46" stop-color="#273653"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".8"/></linearGradient>
+  <linearGradient id="name" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6CFAC8"/><stop offset=".47" stop-color="#64D7FF"/><stop offset="1" stop-color="#BC9DFF"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1525"/><stop offset="1" stop-color="#10121F"/></linearGradient>
+  <clipPath id="window"><rect x="1" y="1" width="958" height="668" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#window)">
+  <rect x="1" y="1" width="958" height="668" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <path d="M1 43H959V1H1Z" fill="#161B22"/>
+  <path d="M1 43H959" stroke="#30363D"/>
+  <circle cx="23" cy="22" r="6" fill="#FF7187"/>
+  <circle cx="44" cy="22" r="6" fill="#FDCB76"/>
+  <circle cx="65" cy="22" r="6" fill="#62E4AC"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+
+<text x="480" y="27" font-size="13" fill="#95A3BF" font-weight="500" text-anchor="middle">alessio@github — zsh</text>
+<text x="35" y="76" font-size="16" fill="#7AF5C4" font-weight="600" >alessio</text>
+<text x="102.48" y="76" font-size="16" fill="#7C8BA9" font-weight="600" >@</text>
+<text x="112.12" y="76" font-size="16" fill="#75BFFF" font-weight="600" >github</text>
+<text x="169.96" y="76" font-size="16" fill="#818FA9" font-weight="600" >:~</text>
+<text x="189.24" y="76" font-size="16" fill="#BAA3FF" font-weight="600" >$</text>
+<text x="208.51999999999998" y="76" font-size="16" fill="#E3EAF8" font-weight="600" >whoami</text>
+<text x="44.4" y="102" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="53.8" y="102" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="63.2" y="102" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="116" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="116" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="130" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="130" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="144" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="44.4" y="144" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="53.8" y="144" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="63.2" y="144" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="144" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="158" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="158" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="172" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="172" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="35.0" y="186" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="72.6" y="186" font-size="14" fill="#6CFAC8" font-weight="700" >#</text>
+<text x="93.5" y="102" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="116" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="130" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="144" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="158" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="172" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="93.5" y="186" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="102.9" y="186" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="112.3" y="186" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="121.7" y="186" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="131.1" y="186" font-size="14" fill="#68F0D8" font-weight="700" >#</text>
+<text x="152.0" y="102" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="161.4" y="102" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="170.8" y="102" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="180.2" y="102" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="189.6" y="102" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="116" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="130" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="144" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="161.4" y="144" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="170.8" y="144" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="180.2" y="144" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="158" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="172" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="152.0" y="186" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="161.4" y="186" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="170.8" y="186" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="180.2" y="186" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="189.6" y="186" font-size="14" fill="#65E8E7" font-weight="700" >#</text>
+<text x="219.9" y="102" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="229.3" y="102" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="238.7" y="102" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="248.1" y="102" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="210.5" y="116" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="210.5" y="130" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="219.9" y="144" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="229.3" y="144" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="238.7" y="144" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="248.1" y="158" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="248.1" y="172" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="210.5" y="186" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="219.9" y="186" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="229.3" y="186" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="238.7" y="186" font-size="14" fill="#65DEEF" font-weight="700" >#</text>
+<text x="278.4" y="102" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="287.8" y="102" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="297.2" y="102" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="306.6" y="102" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="269.0" y="116" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="269.0" y="130" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="278.4" y="144" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="287.8" y="144" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="297.2" y="144" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="306.6" y="158" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="306.6" y="172" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="269.0" y="186" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="278.4" y="186" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="287.8" y="186" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="297.2" y="186" font-size="14" fill="#64D7FF" font-weight="700" >#</text>
+<text x="327.5" y="102" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="336.9" y="102" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="102" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="355.7" y="102" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="365.1" y="102" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="116" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="130" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="144" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="158" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="172" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="327.5" y="186" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="336.9" y="186" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="346.3" y="186" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="355.7" y="186" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="365.1" y="186" font-size="14" fill="#71D0FF" font-weight="700" >#</text>
+<text x="395.4" y="102" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="404.8" y="102" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="414.2" y="102" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="386.0" y="116" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="423.6" y="116" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="386.0" y="130" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="423.6" y="130" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="386.0" y="144" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="423.6" y="144" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="386.0" y="158" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="423.6" y="158" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="386.0" y="172" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="423.6" y="172" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="395.4" y="186" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="404.8" y="186" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="414.2" y="186" font-size="14" fill="#7CCAFF" font-weight="700" >#</text>
+<text x="464.5" y="102" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="473.9" y="102" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="483.3" y="102" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="492.7" y="102" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="502.1" y="102" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="116" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="130" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="144" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="473.9" y="144" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="483.3" y="144" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="492.7" y="144" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="158" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="172" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="464.5" y="186" font-size="14" fill="#8AC4FF" font-weight="700" >#</text>
+<text x="532.4" y="102" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="541.8" y="102" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="551.2" y="102" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="523.0" y="116" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="560.6" y="116" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="523.0" y="130" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="560.6" y="130" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="523.0" y="144" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="560.6" y="144" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="523.0" y="158" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="560.6" y="158" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="523.0" y="172" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="560.6" y="172" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="532.4" y="186" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="541.8" y="186" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="551.2" y="186" font-size="14" fill="#96BFFF" font-weight="700" >#</text>
+<text x="581.5" y="102" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="590.9" y="102" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="600.3" y="102" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="609.7" y="102" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="116" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="619.1" y="116" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="130" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="619.1" y="130" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="144" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="590.9" y="144" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="600.3" y="144" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="609.7" y="144" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="158" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="600.3" y="158" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="172" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="609.7" y="172" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="581.5" y="186" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="619.1" y="186" font-size="14" fill="#A1B5FF" font-weight="700" >#</text>
+<text x="649.4" y="102" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="658.8" y="102" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="668.2" y="102" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="640.0" y="116" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="677.6" y="116" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="640.0" y="130" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="640.0" y="144" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="658.8" y="144" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="668.2" y="144" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="677.6" y="144" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="640.0" y="158" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="677.6" y="158" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="640.0" y="172" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="677.6" y="172" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="649.4" y="186" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="658.8" y="186" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="668.2" y="186" font-size="14" fill="#A6B0FF" font-weight="700" >#</text>
+<text x="698.5" y="102" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="707.9" y="102" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="102" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="726.7" y="102" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="736.1" y="102" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="116" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="130" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="144" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="158" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="172" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="698.5" y="186" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="707.9" y="186" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="717.3" y="186" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="726.7" y="186" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="736.1" y="186" font-size="14" fill="#AFA9FF" font-weight="700" >#</text>
+<text x="766.4" y="102" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="775.8" y="102" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="785.2" y="102" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="757.0" y="116" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="794.6" y="116" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="757.0" y="130" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="794.6" y="130" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="757.0" y="144" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="794.6" y="144" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="757.0" y="158" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="794.6" y="158" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="757.0" y="172" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="794.6" y="172" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="766.4" y="186" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="775.8" y="186" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="785.2" y="186" font-size="14" fill="#B6A3FF" font-weight="700" >#</text>
+<text x="815.5" y="102" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="102" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="116" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="824.9" y="116" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="116" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="130" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="824.9" y="130" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="130" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="144" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="834.3" y="144" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="144" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="158" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="843.7" y="158" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="158" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="172" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="843.7" y="172" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="172" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="815.5" y="186" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="853.1" y="186" font-size="14" fill="#BC9DFF" font-weight="700" >#</text>
+<text x="874.0" y="102" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="883.4" y="102" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="892.8" y="102" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="902.2" y="102" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="911.6" y="102" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="116" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="130" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="144" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="883.4" y="144" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="892.8" y="144" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="902.2" y="144" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="158" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="172" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="874.0" y="186" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="883.4" y="186" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="892.8" y="186" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="902.2" y="186" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="911.6" y="186" font-size="14" fill="#C499FF" font-weight="700" >#</text>
+<text x="35" y="226" font-size="15" fill="#75BFFF" font-weight="600" >education</text>
+<text x="151" y="226" font-size="15" fill="#B09CF5" font-weight="400" >=</text>
+<text x="175" y="226" font-size="15" fill="#D8E3F3" font-weight="400" >Computer Science student @ University of Salerno</text>
+<text x="35" y="250" font-size="15" fill="#75BFFF" font-weight="600" >learning</text>
+<text x="151" y="250" font-size="15" fill="#B09CF5" font-weight="400" >=</text>
+<text x="175" y="250" font-size="15" fill="#D8E3F3" font-weight="400" >Cybersecurity</text>
+<text x="35" y="274" font-size="15" fill="#75BFFF" font-weight="600" >passion</text>
+<text x="151" y="274" font-size="15" fill="#B09CF5" font-weight="400" >=</text>
+<text x="175" y="274" font-size="15" fill="#D8E3F3" font-weight="400" >Technology &amp; software development since childhood</text>
+<rect x="35" y="299" width="890" height="1" fill="#30363D"/>
+<text x="35" y="329" font-size="16" fill="#7AF5C4" font-weight="600" >alessio</text>
+<text x="102.48" y="329" font-size="16" fill="#7C8BA9" font-weight="600" >@</text>
+<text x="112.12" y="329" font-size="16" fill="#75BFFF" font-weight="600" >github</text>
+<text x="169.96" y="329" font-size="16" fill="#818FA9" font-weight="600" >:~</text>
+<text x="189.24" y="329" font-size="16" fill="#BAA3FF" font-weight="600" >$</text>
+<text x="208.51999999999998" y="329" font-size="16" fill="#E3EAF8" font-weight="600" >ls ./tech-stack</text>
+<rect x="35" y="345" width="170" height="31" rx="6" fill="#F5D767" fill-opacity=".09" stroke="#F5D767" stroke-opacity=".48"/>
+<circle cx="48" cy="360.5" r="3" fill="#F5D767"/>
+<text x="60" y="365" font-size="14" fill="#F5D767" font-weight="600" >Python</text>
+<rect x="214" y="345" width="170" height="31" rx="6" fill="#FF9479" fill-opacity=".09" stroke="#FF9479" stroke-opacity=".48"/>
+<circle cx="227" cy="360.5" r="3" fill="#FF9479"/>
+<text x="239" y="365" font-size="14" fill="#FF9479" font-weight="600" >Rust</text>
+<rect x="393" y="345" width="170" height="31" rx="6" fill="#72DBFF" fill-opacity=".09" stroke="#72DBFF" stroke-opacity=".48"/>
+<circle cx="406" cy="360.5" r="3" fill="#72DBFF"/>
+<text x="418" y="365" font-size="14" fill="#72DBFF" font-weight="600" >React</text>
+<rect x="572" y="345" width="170" height="31" rx="6" fill="#D5DFEF" fill-opacity=".09" stroke="#D5DFEF" stroke-opacity=".48"/>
+<circle cx="585" cy="360.5" r="3" fill="#D5DFEF"/>
+<text x="597" y="365" font-size="14" fill="#D5DFEF" font-weight="600" >Next.js</text>
+<rect x="751" y="345" width="174" height="31" rx="6" fill="#64C5FF" fill-opacity=".09" stroke="#64C5FF" stroke-opacity=".48"/>
+<circle cx="764" cy="360.5" r="3" fill="#64C5FF"/>
+<text x="776" y="365" font-size="14" fill="#64C5FF" font-weight="600" >Flutter</text>
+<rect x="35" y="386" width="160" height="31" rx="6" fill="#8FE19D" fill-opacity=".09" stroke="#8FE19D" stroke-opacity=".48"/>
+<circle cx="48" cy="401.5" r="3" fill="#8FE19D"/>
+<text x="60" y="406" font-size="14" fill="#8FE19D" font-weight="600" >Node.js</text>
+<rect x="204" y="386" width="160" height="31" rx="6" fill="#8CE0A0" fill-opacity=".09" stroke="#8CE0A0" stroke-opacity=".48"/>
+<circle cx="217" cy="401.5" r="3" fill="#8CE0A0"/>
+<text x="229" y="406" font-size="14" fill="#8CE0A0" font-weight="600" >Spring</text>
+<rect x="373" y="386" width="160" height="31" rx="6" fill="#C6A8FF" fill-opacity=".09" stroke="#C6A8FF" stroke-opacity=".48"/>
+<circle cx="386" cy="401.5" r="3" fill="#C6A8FF"/>
+<text x="398" y="406" font-size="14" fill="#C6A8FF" font-weight="600" >Kotlin</text>
+<rect x="542" y="386" width="160" height="31" rx="6" fill="#67E8AF" fill-opacity=".09" stroke="#67E8AF" stroke-opacity=".48"/>
+<circle cx="555" cy="401.5" r="3" fill="#67E8AF"/>
+<text x="567" y="406" font-size="14" fill="#67E8AF" font-weight="600" >Android</text>
+<rect x="711" y="386" width="214" height="31" rx="6" fill="#86B5FF" fill-opacity=".09" stroke="#86B5FF" stroke-opacity=".48"/>
+<circle cx="724" cy="401.5" r="3" fill="#86B5FF"/>
+<text x="736" y="406" font-size="14" fill="#86B5FF" font-weight="600" >Jetpack Compose</text>
+<rect x="35" y="435" width="890" height="1" fill="#30363D"/>
+<text x="35" y="465" font-size="16" fill="#7AF5C4" font-weight="600" >alessio</text>
+<text x="102.48" y="465" font-size="16" fill="#7C8BA9" font-weight="600" >@</text>
+<text x="112.12" y="465" font-size="16" fill="#75BFFF" font-weight="600" >github</text>
+<text x="169.96" y="465" font-size="16" fill="#818FA9" font-weight="600" >:~</text>
+<text x="189.24" y="465" font-size="16" fill="#BAA3FF" font-weight="600" >$</text>
+<text x="208.51999999999998" y="465" font-size="16" fill="#E3EAF8" font-weight="600" >cat ./interests.txt</text>
+<text x="35" y="496" font-size="14" fill="#BAA3FF" font-weight="600" >&gt;</text>
+<text x="68" y="496" font-size="16" fill="#EDF2FA" font-weight="600" >Martial Arts</text>
+<text x="68" y="518" font-size="14" fill="#A5B5CF" font-weight="400" >Discipline &amp; personal growth</text>
+<text x="35" y="549" font-size="14" fill="#BAA3FF" font-weight="600" >&gt;</text>
+<text x="68" y="549" font-size="16" fill="#EDF2FA" font-weight="600" >Chess</text>
+<text x="68" y="571" font-size="14" fill="#A5B5CF" font-weight="400" >Strategy &amp; mental challenge</text>
+<rect x="466" y="452" width="1" height="134" fill="#30363D"/>
+<text x="495" y="465" font-size="16" fill="#7AF5C4" font-weight="600" >alessio</text>
+<text x="562.48" y="465" font-size="16" fill="#7C8BA9" font-weight="600" >@</text>
+<text x="572.12" y="465" font-size="16" fill="#75BFFF" font-weight="600" >github</text>
+<text x="629.96" y="465" font-size="16" fill="#818FA9" font-weight="600" >:~</text>
+<text x="649.24" y="465" font-size="16" fill="#BAA3FF" font-weight="600" >$</text>
+<text x="668.52" y="465" font-size="16" fill="#E3EAF8" font-weight="600" >cat ./contact.txt</text>
+<text x="495" y="496" font-size="14" fill="#75BFFF" font-weight="600" >website</text>
+<text x="590" y="496" font-size="15" fill="#6CFAC8" font-weight="600" >alessioforgione.dev</text>
+<text x="495" y="522" font-size="14" fill="#75BFFF" font-weight="600" >ask me</text>
+<text x="590" y="522" font-size="15" fill="#D8E3F3" font-weight="400" >Mobile development</text>
+<text x="590" y="543" font-size="15" fill="#D8E3F3" font-weight="400" >or cybersecurity</text>
+<text x="495" y="569" font-size="14" fill="#A5B5CF" font-weight="400" >Learning new technologies &amp; solving</text>
+<text x="495" y="587" font-size="14" fill="#A5B5CF" font-weight="400" >complex problems.</text>
+<rect x="35" y="596" width="890" height="1" fill="#30363D"/>
+<text x="35" y="634" font-size="16" fill="#7AF5C4" font-weight="600" >alessio</text>
+<text x="102.48" y="634" font-size="16" fill="#7C8BA9" font-weight="600" >@</text>
+<text x="112.12" y="634" font-size="16" fill="#75BFFF" font-weight="600" >github</text>
+<text x="169.96" y="634" font-size="16" fill="#818FA9" font-weight="600" >:~</text>
+<text x="189.24" y="634" font-size="16" fill="#BAA3FF" font-weight="600" >$</text>
+<text x="208.51999999999998" y="634" font-size="16" fill="#E3EAF8" font-weight="600" ></text>
+<rect x="211" y="619" width="10" height="18" rx="1" fill="#6CFAC8"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.48;.5;.98;1" dur="1.25s" repeatCount="indefinite"/></rect>
+</g></g><rect x="1" y="1" width="958" height="668" rx="18" fill="none" stroke="#30363D" stroke-width="2"/></svg>
